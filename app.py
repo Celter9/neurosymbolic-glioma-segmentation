@@ -282,11 +282,11 @@ def analyze_and_render(model, device, pil_image, prob, binary_resized, pixel_spa
 
     c1, c2, c3 = st.columns(3)
     with c1:
-        st.image(pil_image, caption="Original MRI", use_container_width=True)
+        st.image(pil_image, caption="Original MRI", width="stretch")
     with c2:
-        st.image(binary_resized * 255, caption="Predicted Mask", use_container_width=True)
+        st.image(binary_resized * 255, caption="Predicted Mask", width="stretch")
     with c3:
-        st.image(overlay, caption="Overlay (boundary in red)", use_container_width=True)
+        st.image(overlay, caption="Overlay (boundary in red)", width="stretch")
 
     st.markdown("**Model Confidence Heatmap**")
     fig, ax = plt.subplots(figsize=(5, 5))
@@ -442,9 +442,9 @@ elif mode == "Accuracy check (Dice)":
 
         d1, d2, d3 = st.columns(3)
         with d1:
-            st.image(pil, caption="Original MRI", use_container_width=True)
+            st.image(pil, caption="Original MRI", width="stretch")
         with d2:
-            st.image(pred_overlay, caption="Prediction (red)", use_container_width=True)
+            st.image(pred_overlay, caption="Prediction (red)", width="stretch")
         with d3:
-            st.image(truth_overlay, caption="Ground truth (green)", use_container_width=True)
+            st.image(truth_overlay, caption="Ground truth (green)", width="stretch")
         st.caption("Where red and green agree, the model matched the doctor's mask.")
