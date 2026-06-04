@@ -1,0 +1,22 @@
+# Brain Tumor Segmentation & Analysis - runtime dependencies
+#
+# IMPORTANT (GPU users with an NVIDIA card, e.g. RTX 3050):
+# Install torch + torchvision FIRST, separately, with the CUDA build, BEFORE
+# running "pip install -r requirements.txt". Otherwise pip installs the CPU build.
+#
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#
+# Then run:  pip install -r requirements.txt
+# (torch/torchvision are listed below only as a CPU fallback for machines with no GPU.)
+
+torch
+torchvision
+
+streamlit
+numpy
+opencv-python
+tifffile
+matplotlib
+networkx
+scikit-image
+pillow
